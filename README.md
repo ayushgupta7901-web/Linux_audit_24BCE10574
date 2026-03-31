@@ -43,7 +43,7 @@ root/
 ## Installation
 ```bash
 git clone <repo-url>
-cd oss-audit-24BSA10110
+cd Linux_audit_24BCE10574
 chmod +x scripts/*.sh
 ```
 
